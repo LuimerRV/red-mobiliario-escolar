@@ -1271,3 +1271,5 @@ footer.site{background:var(--profundo);color:rgba(244,243,239,.72);padding-block
 /* móvil: alto según el contenido + el espacio justo del mobiliario (sin hueco entre texto y producto) */
 @media (max-width:767px){.hero-claro,.close-or{min-height:0!important}.hero-claro .wrap{padding-bottom:80vw!important}.close-or .wrap{padding-bottom:82vw!important}}
 @media (max-width:767px){.hero-claro .wrap{padding-bottom:90vw!important}.close-or .wrap{padding-bottom:94vw!important}}
+/* «Arma tu lista»: sin parallax en ninguna pantalla (foto fija dentro del banner) */
+.close-b .bg{translate:none!important;inset:0;transform:none;animation:none;will-change:auto}
